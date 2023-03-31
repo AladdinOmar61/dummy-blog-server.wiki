@@ -7,7 +7,9 @@ All Major Requirements:
 - create footer
 - create Button
 - homepage
--  single blog post component
+- blog posts component
+- single blog post component
+- the actual create blog post page
 
 
 ##  Adam 
