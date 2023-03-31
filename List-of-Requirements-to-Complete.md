@@ -10,6 +10,10 @@ All Major Requirements:
 - blog posts component
 - single blog post component
 - the actual create blog post page
+- edit blog post page
+- deleting blog posts
+- if API allows, grab date/time, otherwise create custom hook for it
+- create custom hook for loading features
 
 
 ##  Adam 
