@@ -1,13 +1,14 @@
 All Major Requirements: 
 
 
-## # Adam 
+
+##  Adam 
 
 ### WORKING ON NOW
 
 ### DONE
 
-## # Aladdin
+##  Aladdin
 
 ### WORKING ON NOW
 
