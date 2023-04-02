@@ -20,14 +20,16 @@ All Major Requirements:
 
 ##  Adam 
 
-### WORKING ON NOW
+### TASKS COMPLETED OR WORKING ON 
 
-- create routes for all pages.
+- [x] create routes for all pages.
+- [x] 404 Page
+- [] Create blog post Hook
+- [] Create Get post Hook
 
-### DONE
 
 ##  Aladdin
 
-### WORKING ON NOW
+### TASKS COMPLETED OR WORKING ON
 
-### DONE
+
