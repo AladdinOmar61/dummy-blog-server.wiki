@@ -24,8 +24,8 @@ All Major Requirements:
 
 - [x] create routes for all pages.
 - [x] 404 Page
-- [] Create blog post Hook
-- [] Create Get post Hook
+- [ ] Create blog post Hook
+- [ ] Create Get post Hook
 
 
 ##  Aladdin
