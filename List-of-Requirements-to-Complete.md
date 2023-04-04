@@ -13,10 +13,10 @@ All Major Requirements:
 - single blog post component
 - the actual create blog post page
 - edit blog post page
-- deleting blog posts
-- if API allows, grab date/time, otherwise create custom hook for it
+~~ deleting blog posts ~~
+~~ if API allows, grab date/time, otherwise create custom hook for it ~~
 - create custom hook for loading features
-- create routes for all pages.
+~~ create routes for all pages ~~
 
 ##  Adam 
 
@@ -24,8 +24,11 @@ All Major Requirements:
 
 - [x] create routes for all pages.
 - [x] 404 Page
-- [ ] Create blog post Hook
-- [ ] Create Get post Hook
+- [x] created Redux global reducer with state
+- [x] managed state and all async calls to the blog server
+- [x] DELETE POST GET PATCH AND GET ALL POSTS finished
+- [ ] Create Page/Navbar Aesthics
+- [ ] Page Aesthetics
 
 
 ##  Aladdin
