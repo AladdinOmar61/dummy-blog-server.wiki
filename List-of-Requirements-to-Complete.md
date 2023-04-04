@@ -13,10 +13,10 @@ All Major Requirements:
 - single blog post component
 - the actual create blog post page
 - edit blog post page
-~~ deleting blog posts ~~
-~~ if API allows, grab date/time, otherwise create custom hook for it ~~
+- ~~deleting blog posts~~
+- ~~if API allows, grab date/time, otherwise create custom hook for it~~
 - create custom hook for loading features
-~~ create routes for all pages ~~
+- ~~create routes for all pages~~
 
 ##  Adam 
 
