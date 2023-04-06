@@ -35,4 +35,9 @@ All Major Requirements:
 
 ### TASKS COMPLETED OR WORKING ON
 
+- [ ] create header 
+- [ ] create footer
+- [ ] create Button
+- [ ] homepage
+
 
