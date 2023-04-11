@@ -27,6 +27,7 @@ All Major Requirements:
 - [x] created Redux global reducer with state
 - [x] managed state and all async calls to the blog server
 - [x] DELETE POST GET PATCH AND GET ALL POSTS finished
+- [x] the actual create blog post page
 - [ ] Create Page/Navbar Aesthics
 - [ ] Page Aesthetics
 
@@ -35,9 +36,10 @@ All Major Requirements:
 
 ### TASKS COMPLETED OR WORKING ON
 
-- [ ] create header 
-- [ ] create footer
-- [ ] create Button
-- [ ] homepage
-
+- [x] create header 
+- [x] create footer
+- [x] create Button
+- [x] homepage
+- [x] single blog post component
+- [x] edit blog post page
 
